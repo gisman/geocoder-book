@@ -1,0 +1,241 @@
+{
+  "main": {
+    "id": "4c91a57960e194bf",
+    "type": "split",
+    "children": [
+      {
+        "id": "1908dca3ec807752",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2b496cf84c311b7b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TOC.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TOC"
+            }
+          },
+          {
+            "id": "ba3a282b6a4b1886",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "pages/features.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "features"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "41a6910142e9e00b",
+    "type": "split",
+    "children": [
+      {
+        "id": "0f72a7905c998220",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bd284de7bcbabba1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "7771cc6e2e76a99c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "7a04f2a1d5cb0207",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "06f1e6332f5818a3",
+    "type": "split",
+    "children": [
+      {
+        "id": "f79a445031d8ae3c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9982c8b7b0ab5b80",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "pages/features.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "백링크"
+            }
+          },
+          {
+            "id": "6eecaf41a898eddb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "pages/features.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "나가는 링크"
+            }
+          },
+          {
+            "id": "9f67d4080ad67558",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "6b5188ed41ba988c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "모든 속성"
+            }
+          },
+          {
+            "id": "9fbf3d6e788d03a2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "pages/features.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "개요"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false,
+      "wikidocs:위키독스 책 목록 가져오기": false,
+      "wikidocs:위키독스 블로그 가져오기": false
+    }
+  },
+  "active": "bd284de7bcbabba1",
+  "lastOpenFiles": [
+    "geocoder-book/08. 지원 및 문의.md",
+    "geocoder-book/07. 오픈소스 기여.md",
+    "geocoder-book/06. 자주 묻는 질문.md",
+    "geocoder-book/05. Pandas와 함께 사용하기.md",
+    "geocoder-book/04. API 사용법/04-08 API Swagger 문서(온라인 테스트).md",
+    "geocoder-book/04. API 사용법/04-07 토큰 통계.md",
+    "geocoder-book/04. API 사용법/04-06 행정동 이력.md",
+    "geocoder-book/04. API 사용법/04-05 좌표로 행정구역 형상 검색.md",
+    "geocoder-book/04. API 사용법/04-04 코드로 행정구역 형상 검색.md",
+    "geocoder-book/04. API 사용법/04-03 역 지오코딩.md",
+    "geocoder-book/04. API 사용법/04-02 주소 지오코딩.md",
+    "geocoder-book/04. API 사용법/04-01 인증.md",
+    "geocoder-book/04. API 사용법",
+    "geocoder-book/04. API 사용법.md",
+    "geocoder-book/03. 웹 서비스 사용법/03-09 Pro 회원 혜택.md",
+    "geocoder-book/03. 웹 서비스 사용법/03-08 사이드바 활용하기.md",
+    "geocoder-book/03. 웹 서비스 사용법/03-07 공공데이터 지오코딩.md",
+    "geocoder-book/03. 웹 서비스 사용법/03-06 파일 리버스 지오코딩.md",
+    "geocoder-book/03. 웹 서비스 사용법/03-05 파일 지오코딩.md",
+    "geocoder-book/03. 웹 서비스 사용법/03-04 지오코딩 사용하기.md",
+    "geocoder-book/03. 웹 서비스 사용법/03-03 지도 사용하기.md",
+    "geocoder-book/03. 웹 서비스 사용법/03-02 프로필 관리.md",
+    "geocoder-book/03. 웹 서비스 사용법/03-01 계정 관리.md",
+    "geocoder-book/03. 웹 서비스 사용법",
+    "geocoder-book/03. 웹 서비스 사용법.md",
+    "geocoder-book/02. 특징.md",
+    "geocoder-book/01. 소개.md",
+    "geocoder-book/metadata.md",
+    "geocoder-book",
+    "Pasted image 20261122125739.png"
+  ]
+}

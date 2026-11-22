@@ -1,0 +1,16 @@
+site_name: Gimi9 Geocoder 사용자 매뉴얼
+use_directory_urls: true  # 서브 경로 및 로컬 파일 직접 실행 호환
+docs_dir: pages
+
+theme:
+  name: material
+  language: ko
+  font: false              # 폐쇄망 환경을 위해 Google Fonts 외부 통신 차단
+  features:
+    - navigation.sections
+    - search.suggest
+    - search.highlight
+
+plugins:
+  - search:
+      lang: ko             # 오프라인 브라우저 내장 한국어 검색 지원

@@ -1,0 +1,114 @@
+[project]
+site_url = "https://geocoder.gimi9.com/"
+site_name = "지오코더 설명서"
+site_description = "지오코더 웹 서비스 및 API 완벽 사용 설명서"
+site_author = "지오코더팀"
+docs_dir = "pages"
+site_dir = "manual"
+
+copyright = "Copyright &copy; 2022 기미나인 지오코더"
+
+# repo_url = "https://github.com/user/repo"
+# repo_name = "user/repo"
+# edit_uri = "edit/main/pages/"
+
+nav = [
+  { "홈" = "index.md" },
+  { "01. 소개" = "introduction.md" },
+  { "02. 특징" = "features.md" },
+  { "03. 웹 서비스 사용법" = [
+    { "웹 서비스 개요" = "web-service.md" },
+    { "계정 관리" = "account-management.md" },
+    { "프로필 관리" = "profile-management.md" },
+    { "지도 사용하기" = "basemap.md" },
+    { "지오코딩 사용하기" = "geocoding.md" },
+    { "파일 지오코딩" = "file-geocoding.md" },
+    { "파일 리버스 지오코딩" = "file-reverse-geocoding.md" },
+    { "공공데이터 지오코딩" = "opendata-geocoding.md" },
+    { "사이드바 활용하기" = "using-sidebar.md" },
+    { "Pro 회원 혜택" = "pro-features.md" },
+  ] },
+  { "04. API 사용법" = [
+    { "API 개요" = "api-usage.md" },
+    { "인증" = "authentication.md" },
+    { "주소 지오코딩" = "address-geocoding.md" },
+    { "역 지오코딩" = "reverse-geocoding.md" },
+    { "코드로 행정구역 형상 검색" = "search-administrative-division-by-code.md" },
+    { "좌표로 행정구역 형상 검색" = "search-administrative-division-by-coordinate.md" },
+    { "행정동 이력" = "administrative-dong-history.md" },
+    { "토큰 통계" = "token-statistics.md" },
+    { "API Swagger 문서(온라인 테스트)" = "api-swagger.md" },
+  ] },
+  { "05. Pandas와 함께 사용하기" = "using-with-pandas.md" },
+  { "06. 자주 묻는 질문" = "faq.md" },
+  { "07. 오픈소스 기여" = "contributing.md" },
+  { "08. 지원 및 문의" = "support.md" },
+]
+
+[project.theme]
+language = "ko"
+features = [
+  "announce.dismiss",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "content.footnote.tooltips",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "라이트 모드로 전환"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "다크 모드로 전환"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "시스템 설정으로 전환"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.caret = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tilde = {}
